@@ -48,7 +48,7 @@
     "download": "Download gratuito",
     "thanks_title": "Obrigado por baixar o plugin!",
     "thanks": "Depois de experimentar, me conte como foi. Adoraria saber o que funcionou bem e o que posso melhorar.",
-    "invitation": "Se quiser ajudar a criar os próximos plugins e contribuir para o nosso casamento, seu apoio será muito bem-vindo.",
+    "invitation": "Se quiser ajudar a criar os próximos plugins e contribuir para o nosso <span class=\"wedding-rings\">casamento</span>, seu apoio será muito bem-vindo.",
     "feedback": "Enviar feedback no GitHub"
   },
   "release": {

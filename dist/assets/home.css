@@ -33,8 +33,13 @@ dialog img { display: block; max-width: 100%; max-height: 76vh; }
 #download-thanks form { float: right; margin: -8px -8px 0 8px; }
 #download-thanks button { background: transparent; color: inherit; border: 0; font-size: 1.5rem; }
 #download-thanks h2 { margin-top: 0; }
-.thanks-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-.thanks-actions .feedback { background: transparent; border: 1px solid var(--mint); color: var(--mint); }
+.wedding-rings { white-space: nowrap; }
+.wedding-rings::after { content: ""; display: inline-block; width: 1.55em; height: 1.15em; margin-left: .2em; vertical-align: -.22em; background: url("./wedding-rings.svg") center / contain no-repeat; }
+.thanks-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.thanks-actions .cta { display: inline-flex; flex: 1 1 auto; justify-content: center; align-items: center; min-height: 46px; padding: 10px 16px; border: 1px solid var(--mint); border-radius: 10px; text-align: center; text-decoration: none; }
+.thanks-actions .feedback { background: var(--graphite); border-color: var(--blue); color: var(--blue); }
+.thanks-actions .feedback:hover { background: var(--blue); color: var(--graphite); }
+@media (max-width: 480px) { .thanks-actions { flex-direction: column; } }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 @media(max-width:720px) {
   header .bar { flex-wrap: wrap; padding-block: 10px 0; gap: 6px; }
