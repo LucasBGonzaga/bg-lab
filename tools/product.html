@@ -10,8 +10,11 @@
     <section class="specs"><h2>$details</h2><dl>$specs</dl></section>
     <section><h2>$gallery</h2><div class="shot-grid">$screenshots</div></section>
     <section id="download"><h2>$download</h2>$release_panel
-      <p>$thanks $feedback_link</p>
-      <p>$invitation</p><a class="cta" href="./$home#support">$support</a>
+      <dialog id="download-thanks" aria-labelledby="thanks-title">
+        <form method="dialog"><button aria-label="$close_dialog">×</button></form>
+        <h2 id="thanks-title">$thanks_title</h2><p>$thanks</p><p>$invitation</p>
+        <div class="thanks-actions">$feedback_link<a class="cta" href="./$home#support">$support</a></div>
+      </dialog>
     </section>
     <section><h2>$install</h2><p>$installation</p></section>
     <section><h2>$changes</h2><p>$history</p></section>

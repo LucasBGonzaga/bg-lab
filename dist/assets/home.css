@@ -29,6 +29,12 @@ dialog::backdrop { background: #000c; }
 dialog form { text-align: right; margin-bottom: 10px; }
 dialog button { font: inherit; padding: 6px 14px; cursor: pointer; }
 dialog img { display: block; max-width: 100%; max-height: 76vh; }
+#download-thanks { width: min(92vw, 32rem); padding: 28px; margin: auto; border-radius: 14px; color: var(--white); }
+#download-thanks form { float: right; margin: -8px -8px 0 8px; }
+#download-thanks button { background: transparent; color: inherit; border: 0; font-size: 1.5rem; }
+#download-thanks h2 { margin-top: 0; }
+.thanks-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.thanks-actions .feedback { background: transparent; border: 1px solid var(--mint); color: var(--mint); }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 @media(max-width:720px) {
   header .bar { flex-wrap: wrap; padding-block: 10px 0; gap: 6px; }

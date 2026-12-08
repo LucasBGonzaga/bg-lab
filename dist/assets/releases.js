@@ -40,6 +40,9 @@ async function showLatestRelease(panel) {
       const link = document.createElement("a");
       link.href = url.href;
       link.textContent = asset.name;
+      link.addEventListener("click", () => {
+        document.querySelector("#download-thanks").showModal();
+      });
       const item = document.createElement("li");
       item.append(link);
       links.push(item);

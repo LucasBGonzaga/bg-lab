@@ -46,7 +46,8 @@
     "others": "Outros plugins",
     "more": "Conhecer",
     "download": "Download gratuito",
-    "thanks": "Obrigado por tocar com um dos meus plugins! Depois de experimentar, me conte como foi. Adoraria saber o que funcionou bem e o que posso melhorar.",
+    "thanks_title": "Obrigado por baixar o plugin!",
+    "thanks": "Depois de experimentar, me conte como foi. Adoraria saber o que funcionou bem e o que posso melhorar.",
     "invitation": "Se quiser ajudar a criar os próximos plugins e contribuir para o nosso casamento, seu apoio será muito bem-vindo.",
     "feedback": "Enviar feedback no GitHub"
   },

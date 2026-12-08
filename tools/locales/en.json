@@ -46,7 +46,8 @@
     "others": "Other plugins",
     "more": "Explore",
     "download": "Free download",
-    "thanks": "Thanks for making music with one of my plugins! Once you’ve tried it, I’d love to hear what worked for you and what I could improve.",
+    "thanks_title": "Thanks for downloading the plugin!",
+    "thanks": "Once you’ve tried it, I’d love to hear what worked for you and what I could improve.",
     "invitation": "If you’d like to help me build the next plugin and help us get ready for our wedding, your support is always welcome.",
     "feedback": "Share feedback on GitHub"
   },

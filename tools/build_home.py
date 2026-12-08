@@ -136,7 +136,7 @@ def product_content(product, lang):
         if url.scheme != "https" or not url.hostname:
             raise ValueError("Issue URL must use HTTPS")
         report = f'<a class="product-link" href="{escape(issue_url)}">{labels["report"]}</a>'
-        feedback_link = f'<a class="product-link" href="{escape(issue_url)}">{labels["feedback"]}</a>'
+        feedback_link = f'<a class="cta feedback" href="{escape(issue_url)}">{labels["feedback"]}</a>'
     related = " ".join(f'<a href="./{detail_page(p, lang)}">{escape(p["name"])}</a>'
                        for p in PRODUCTS if p != product)
     items = "".join(f"<li>{escape(s)}</li>" for s in product.get("features", product["highlights"])[lang])
@@ -145,7 +145,8 @@ def product_content(product, lang):
         tone=TONES.get(product["accent"], "mint"), free=COPY[lang]["free"], art=gallery(product, lang, cover=True) or wave(product), items=items,
         screenshots=gallery(product, lang) or f'<p>{labels["later"]}</p>', specs=specs,
         installation=escape(technical.get("install") or labels["later"]), history=escape(technical.get("changes") or labels["later"]),
-        issue_link=report, feedback_link=feedback_link, related=related, release_panel=release_panel)
+        issue_link=report, feedback_link=feedback_link, close_dialog=COPY[lang]["close"],
+        related=related, release_panel=release_panel)
 
 
 def support_options(settings, lang):
