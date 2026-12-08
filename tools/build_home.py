@@ -151,7 +151,8 @@ def product_content(product, lang):
 
 def support_options(settings, lang):
     choices = []
-    names = {"koFi": "Ko-fi", "buyMeACoffee": "Buy Me a Coffee", "githubSponsors": "GitHub Sponsors",
+    names = {"koFi": "Apoiar em dólar pelo Ko-fi" if lang == "pt-BR" else "Support in USD on Ko-fi",
+             "buyMeACoffee": "Buy Me a Coffee", "githubSponsors": "GitHub Sponsors",
              "campaign": "Campanha especial" if lang == "pt-BR" else "Special campaign"}
     pix = settings.get("pix")
     if isinstance(pix, dict):
@@ -177,7 +178,8 @@ def support_options(settings, lang):
             dest = urlsplit(url)
             if dest.scheme != "https" or not dest.hostname or dest.username or dest.password:
                 raise ValueError(f"Invalid HTTPS URL for {method}")
-            choices.append(f'<a class="product-link" href="{escape(url)}">{name}</a>')
+            style = "cta" if method == "koFi" else "product-link"
+            choices.append(f'<a class="{style}" href="{escape(url)}">{name}</a>')
     if not choices:
         return f'<small>{COPY[lang]["soon"]}</small>'
     return '<div class="support-options">' + "".join(choices) + "</div>"
