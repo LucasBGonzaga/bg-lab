@@ -11,7 +11,7 @@
     "catalog": "CATÁLOGO",
     "plugins_title": "Plugins gratuitos",
     "about_title": "Sobre o desenvolvedor",
-    "bio": "Sou Lucas Braz Gonzaga, criador da BG Lab. Faço os plugins que gostaria de ter à mão quando vou tocar e os compartilho de graça para que outros músicos também possam usá-los. Agora estamos preparando nosso casamento. Se uma dessas ferramentas fizer parte de uma música sua, já vou ficar feliz. E, se quiser contribuir, seu apoio também nos ajuda a chegar ao grande dia.",
+    "bio": "Sou Lucas Braz Gonzaga, músico, membro do ministério de louvor e criador da BG Lab. Sempre quis ter acesso a plugins de qualidade para fazer música sem ter que pagar por cada ferramenta. Foi daí que nasceu a ideia de criar meus próprios instrumentos e compartilhá-los com outros músicos.",
     "voluntary": "CONTRIBUIÇÕES VOLUNTÁRIAS",
     "support_title": "Apoie a BG Lab",
     "support_body": "As ferramentas da BG Lab são gratuitas. Se quiser apoiar meu trabalho e os preparativos do nosso casamento, sua contribuição é bem-vinda.",
@@ -24,7 +24,9 @@
     "zoom": "Ampliar",
     "missing_title": "Página não encontrada",
     "missing_text": "Esta página pode ter mudado de endereço. Você pode continuar pelo catálogo da BG Lab.",
-    "portrait_alt": "Lucas e sua noiva juntos, com um buquê de flores."
+    "portrait_alt": "Lucas e sua noiva juntos, com um buquê de flores.",
+    "wedding": "Vou me casar em breve! Tudo por aqui é gratuito. Se quiser contribuir, seu apoio me ajuda a criar novos plugins e a preparar esse momento tão feliz (e caro!) da nossa vida.",
+    "blessing": "Que a paz de Deus reine em sua vida."
   },
   "product": {
     "featured": "Plugin em destaque",
@@ -43,7 +45,10 @@
     "report": "Reportar um problema",
     "others": "Outros plugins",
     "more": "Conhecer",
-    "download": "Download gratuito"
+    "download": "Download gratuito",
+    "thanks": "Obrigado por tocar com um dos meus plugins! Depois de experimentar, me conte como foi. Adoraria saber o que funcionou bem e o que posso melhorar.",
+    "invitation": "Se quiser ajudar a criar os próximos plugins e contribuir para o nosso casamento, seu apoio será muito bem-vindo.",
+    "feedback": "Enviar feedback no GitHub"
   },
   "release": {
     "loading": "Consultando a versão publicada…",
