@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.key
+*.vst3
+*.dll
+*.exe
+*.zip
+.DS_Store
+Thumbs.db
+/arquivo-local/
+/distribuicao/

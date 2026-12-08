@@ -1,0 +1,63 @@
+/* Cores de marca e superfícies compartilhadas */
+:root {
+  color-scheme: dark;
+  --graphite: #14191f;
+  --mint: #83dfb6;
+  --gold: #f4cd78;
+  --blue: #83b8ee;
+  --white: #f4f6f5;
+  --line: #354046;
+  --muted: #bac5c5;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--white); background: var(--graphite); }
+.wrap { width: min(90%, 1240px); margin-inline: auto; }
+header, footer { background: #11161a; }
+header { border-bottom: 1px solid var(--line); }
+.bar, nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.bar { min-height: 78px; }
+.bar img { display: block; }
+a { color: inherit; text-decoration: none; }
+nav a { padding: 12px 0; }
+a:hover { color: var(--mint); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+.skip { position: absolute; left: 10px; top: 10px; transform: translateY(-160%); background: var(--white); color: var(--graphite); padding: 10px; z-index: 2; }
+.skip:focus { transform: none; }
+.hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; min-height: clamp(420px, 38vw, 580px); gap: 1rem; }
+.label { color: var(--mint); font: 600 .78rem/1.5 ui-monospace, Consolas, monospace; letter-spacing: .15em; margin: 0 0 18px; }
+.label i { display: inline-block; width: 22px; height: 2px; background: currentColor; vertical-align: middle; margin-right: 7px; }
+h1,h2,p { margin-top: 0; }
+h1 { font-size: clamp(3.25rem, 6.4vw, 6.5rem); line-height: .98; letter-spacing: -.07em; margin-bottom: 24px; }
+h1 em { font-weight: 500; color: var(--mint); }
+.lede,.signature p:not(.label) { font-size: 1.1rem; line-height: 1.55; color: var(--muted); }
+.art { position: relative; background: radial-gradient(ellipse at center, #28403a55, transparent 70%); }
+.art img { width: 100%; height: auto; display: block; }
+.art span { display: block; text-align: center; font-family: ui-monospace, Consolas, monospace; font-size: .82rem; letter-spacing: .06em; color: var(--muted); }
+.palette,.signature { padding-block: 44px; border-top: 1px solid var(--line); }
+h2 { font-size: clamp(1.8rem,3vw,2.65rem); line-height: 1.1; letter-spacing: -.05em; margin-bottom: 26px; }
+.palette .label,.signature .label { margin-bottom: 9px; }
+ul { list-style: none; display: grid; grid-template-columns: repeat(5,1fr); gap: 16px; margin: 0; padding: 0; }
+.swatch { border-radius: 8px; height: 84px; border: 1px solid #ffffff30; margin-bottom: 12px; }
+li strong,li code { display: block; }
+li code { color: var(--muted); margin-top: 4px; }
+.signature { display: grid; grid-template-columns: 1.2fr 1fr .4fr; gap: 24px; align-items: stretch; }
+.signature p { max-width: 38ch; margin-bottom: 0; }
+.sample { display: grid; place-items: center; min-height: 140px; background: #10151a; border: 1px solid var(--line); border-radius: 8px; }
+.mini { background: var(--mint); }
+footer { color: var(--muted); font-size: .9rem; }
+@media(max-width: 720px) {
+  .bar { min-height: 66px; gap: 12px; }
+  nav { gap: 14px; }
+  .bar img { width: 105px; height: auto; }
+  .hero { grid-template-columns: 1fr; padding-block: 42px 28px; gap: 0; }
+  .art { max-width: 420px; width: 100%; justify-self: center; }
+  .art img { margin-block: -12px; }
+  ul { grid-template-columns: repeat(2,1fr); }
+  .signature { grid-template-columns: 2fr 1fr; gap: 12px; }
+  .signature > div:first-child { grid-column: 1/-1; }
+  .sample img { max-width: 82%; }
+  .wide { display: none; }
+}
+@media(prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

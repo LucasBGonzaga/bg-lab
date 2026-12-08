@@ -1,0 +1,467 @@
+{
+  "plugins": [
+    {
+      "id": "teclasampler",
+      "name": "TeclaSampler",
+      "category": "Multi-Instrument Sampler",
+      "accent": "dourado",
+      "distribution": "freeware",
+      "description": {
+        "pt-BR": "Distribua instrumentos em oito canais e prepare cenas para o palco ou o estúdio.",
+        "en": "Arrange instruments across eight channels and prepare scenes for the stage or studio."
+      },
+      "highlights": {
+        "pt-BR": [
+          "SoundFonts SF2 e arquivos SFZ",
+          "Divisão de teclado",
+          "Mixer integrado"
+        ],
+        "en": [
+          "SF2 SoundFonts and SFZ",
+          "Keyboard splits",
+          "Integrated mixer"
+        ]
+      },
+      "screenshots": [
+        {
+          "src": "assets/teclasampler/Mixer.png",
+          "width": 1453,
+          "height": 899,
+          "alt": {
+            "pt-BR": "TeclaSampler — Mixer de oito canais",
+            "en": "TeclaSampler — Eight-channel mixer"
+          },
+          "preview": "assets/teclasampler/Mixer.webp"
+        },
+        {
+          "src": "assets/teclasampler/Selecionar timbre.png",
+          "width": 1451,
+          "height": 899,
+          "alt": {
+            "pt-BR": "TeclaSampler — Seleção de timbres",
+            "en": "TeclaSampler — Instrument browser"
+          },
+          "preview": "assets/teclasampler/Selecionar timbre.webp"
+        },
+        {
+          "src": "assets/teclasampler/Bancos.png",
+          "width": 1449,
+          "height": 897,
+          "alt": {
+            "pt-BR": "TeclaSampler — Bancos de instrumentos",
+            "en": "TeclaSampler — Instrument banks"
+          },
+          "preview": "assets/teclasampler/Bancos.webp"
+        },
+        {
+          "src": "assets/teclasampler/Drumpads.png",
+          "width": 1452,
+          "height": 898,
+          "alt": {
+            "pt-BR": "TeclaSampler — Pads de bateria",
+            "en": "TeclaSampler — Drum pads"
+          },
+          "preview": "assets/teclasampler/Drumpads.webp"
+        }
+      ],
+      "releaseRepository": "LucasBGonzaga/bg-lab-teclasampler",
+      "features": {
+        "pt-BR": [
+          "Oito canais de instrumentos",
+          "Carregamento de SoundFonts SF2, arquivos SFZ e samples",
+          "Mixer integrado",
+          "Gerenciamento de cenas",
+          "Pads",
+          "Live Boost",
+          "Controle de velocity",
+          "Divisão de teclado",
+          "Efeitos individuais",
+          "Limitador master",
+          "Carregue seus próprios instrumentos SF2 e SFZ. As bibliotecas são escolhidas pelo músico."
+        ],
+        "en": [
+          "Eight instrument channels",
+          "Load SF2 SoundFonts, SFZ files and samples",
+          "Integrated mixer",
+          "Scene management",
+          "Pads",
+          "Live Boost",
+          "Velocity control",
+          "Keyboard splits",
+          "Individual effects",
+          "Master limiter",
+          "Load your own SF2 and SFZ instruments from your library."
+        ]
+      },
+      "technical": {
+        "pt-BR": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extraia o ZIP, copie a pasta .vst3 inteira para C:\\Program Files\\Common Files\\VST3 e atualize a lista de plugins da DAW.",
+          "version": "0.8.0"
+        },
+        "en": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extract the ZIP, copy the entire .vst3 folder to C:\\Program Files\\Common Files\\VST3 and rescan plugins in your DAW.",
+          "version": "0.8.0"
+        }
+      },
+      "categoryLabels": {
+        "pt-BR": "Sampler de múltiplos instrumentos"
+      },
+      "issueUrl": "https://github.com/LucasBGonzaga/bg-lab-teclasampler/issues/new"
+    },
+    {
+      "id": "ciclo-5",
+      "name": "Ciclo 5",
+      "category": "Live Loop Station",
+      "accent": "azul-ciano",
+      "distribution": "freeware",
+      "description": {
+        "pt-BR": "Grave e sobreponha cinco faixas independentes durante a performance.",
+        "en": "Record and layer five independent tracks as you perform."
+      },
+      "highlights": {
+        "pt-BR": [
+          "Controle MIDI",
+          "Quantização",
+          "Reprodução reversa"
+        ],
+        "en": [
+          "MIDI control",
+          "Quantization",
+          "Reverse playback"
+        ]
+      },
+      "screenshots": [
+        {
+          "src": "assets/ciclo-5/01.png",
+          "width": 1387,
+          "height": 811,
+          "alt": {
+            "pt-BR": "Ciclo 5 — Cinco faixas com loops em reprodução",
+            "en": "Ciclo 5 — Five tracks with loops playing"
+          },
+          "preview": "assets/ciclo-5/01.webp"
+        },
+        {
+          "src": "assets/ciclo-5/00.png",
+          "width": 1385,
+          "height": 810,
+          "alt": {
+            "pt-BR": "Ciclo 5 — Controles das cinco faixas",
+            "en": "Ciclo 5 — Five-track controls"
+          },
+          "preview": "assets/ciclo-5/00.webp"
+        },
+        {
+          "src": "assets/ciclo-5/02.png",
+          "width": 1385,
+          "height": 812,
+          "alt": {
+            "pt-BR": "Ciclo 5 — Painel de configuração do looper",
+            "en": "Ciclo 5 — Looper configuration panel"
+          },
+          "preview": "assets/ciclo-5/02.webp"
+        }
+      ],
+      "releaseRepository": "LucasBGonzaga/bg-lab-ciclo-5",
+      "features": {
+        "pt-BR": [
+          "Cinco faixas independentes",
+          "Efeitos de entrada e de faixa",
+          "Controle MIDI",
+          "Quantização",
+          "Metrônomo",
+          "Controle de andamento",
+          "Pan e volume independentes",
+          "Reprodução reversa",
+          "Undo e mute",
+          "Sincronização com DAW",
+          "O looper grava o sinal de entrada ao vivo. Para tocar fora da DAW, abra CICLO 5.exe."
+        ],
+        "en": [
+          "Five independent tracks",
+          "Input and track effects",
+          "MIDI control",
+          "Quantization",
+          "Metronome",
+          "Tempo control",
+          "Independent pan and volume",
+          "Reverse playback",
+          "Undo and mute",
+          "DAW synchronization",
+          "The looper records your live input. Open CICLO 5.exe to play outside your DAW."
+        ]
+      },
+      "technical": {
+        "pt-BR": {
+          "systems": "Windows x64",
+          "formats": "VST3 e aplicativo independente",
+          "install": "Extraia o ZIP, copie a pasta .vst3 inteira para C:\\Program Files\\Common Files\\VST3 e atualize a lista de plugins da DAW.",
+          "version": "0.1.0"
+        },
+        "en": {
+          "systems": "Windows x64",
+          "formats": "VST3 and standalone application",
+          "install": "Extract the ZIP, copy the entire .vst3 folder to C:\\Program Files\\Common Files\\VST3 and rescan plugins in your DAW.",
+          "version": "0.1.0"
+        }
+      },
+      "categoryLabels": {
+        "pt-BR": "Estação de loops ao vivo"
+      },
+      "issueUrl": "https://github.com/LucasBGonzaga/bg-lab-ciclo-5/issues/new"
+    },
+    {
+      "id": "drumsampler",
+      "name": "DrumSampler",
+      "category": "Acoustic Drum Instrument",
+      "accent": "vermelho suave",
+      "distribution": "freeware",
+      "description": {
+        "pt-BR": "Monte uma bateria acústica virtual com seus samples e toque por MIDI ou E-Drum.",
+        "en": "Build a virtual acoustic kit with your samples and play it via MIDI or electronic drums."
+      },
+      "highlights": {
+        "pt-BR": [
+          "Round robin",
+          "Articulações",
+          "Troca de samples"
+        ],
+        "en": [
+          "Round robin",
+          "Articulations",
+          "Sample replacement"
+        ]
+      },
+      "screenshots": [
+        {
+          "src": "assets/drumsampler/Drum Kit.png",
+          "width": 1279,
+          "height": 799,
+          "alt": {
+            "pt-BR": "DrumSampler — Kit de bateria acústica",
+            "en": "DrumSampler — Acoustic drum kit"
+          },
+          "preview": "assets/drumsampler/Drum Kit.webp"
+        },
+        {
+          "src": "assets/drumsampler/Mixer.png",
+          "width": 1281,
+          "height": 798,
+          "alt": {
+            "pt-BR": "DrumSampler — Mixer da bateria",
+            "en": "DrumSampler — Drum mixer"
+          },
+          "preview": "assets/drumsampler/Mixer.webp"
+        },
+        {
+          "src": "assets/drumsampler/Samples.png",
+          "width": 1282,
+          "height": 801,
+          "alt": {
+            "pt-BR": "DrumSampler — Seleção de samples",
+            "en": "DrumSampler — Sample selection"
+          },
+          "preview": "assets/drumsampler/Samples.webp"
+        },
+        {
+          "src": "assets/drumsampler/MIDI - EDrum.png",
+          "width": 1279,
+          "height": 746,
+          "alt": {
+            "pt-BR": "DrumSampler — Mapeamento MIDI e E-Drum",
+            "en": "DrumSampler — MIDI and electronic drum mapping"
+          },
+          "preview": "assets/drumsampler/MIDI - EDrum.webp"
+        },
+        {
+          "src": "assets/drumsampler/Effects.png",
+          "width": 1280,
+          "height": 799,
+          "alt": {
+            "pt-BR": "DrumSampler — Efeitos da bateria",
+            "en": "DrumSampler — Drum effects"
+          },
+          "preview": "assets/drumsampler/Effects.webp"
+        }
+      ],
+      "releaseRepository": "LucasBGonzaga/bg-lab-drumsampler",
+      "features": {
+        "pt-BR": [
+          "Interface visual de bateria",
+          "Mixer",
+          "Importação e substituição de samples",
+          "Round robin",
+          "Controle de velocity",
+          "Articulações",
+          "Configuração MIDI e E-Drum",
+          "Efeitos",
+          "Presets",
+          "Esta edição é o instrumento VST3 recompilado para Windows x64. Os kits são carregados separadamente. A release inclui o código-fonte correspondente sob AGPLv3 e os hashes SHA-256."
+        ],
+        "en": [
+          "Visual drum kit",
+          "Mixer",
+          "Sample import and replacement",
+          "Round robin",
+          "Velocity control",
+          "Articulations",
+          "MIDI and electronic drum setup",
+          "Effects",
+          "Presets",
+          "This edition is the rebuilt Windows x64 VST3 instrument. Load drum kits separately. The release includes the corresponding AGPLv3 source and SHA-256 checksums."
+        ]
+      },
+      "technical": {
+        "pt-BR": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extraia o ZIP, copie a pasta .vst3 inteira para C:\\Program Files\\Common Files\\VST3 e atualize a lista de plugins da DAW.",
+          "version": "0.9.0"
+        },
+        "en": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extract the ZIP, copy the entire .vst3 folder to C:\\Program Files\\Common Files\\VST3 and rescan plugins in your DAW.",
+          "version": "0.9.0"
+        }
+      },
+      "categoryLabels": {
+        "pt-BR": "Instrumento de bateria acústica"
+      },
+      "issueUrl": "https://github.com/LucasBGonzaga/bg-lab-drumsampler/issues/new"
+    },
+    {
+      "id": "ritmo-8",
+      "name": "Ritmo 8",
+      "category": "Drum Step Sequencer",
+      "accent": "verde",
+      "distribution": "freeware",
+      "description": {
+        "pt-BR": "Programe bateria e percussão por passos, com oito instrumentos e quatro padrões.",
+        "en": "Sequence drums and percussion step by step with eight instruments and four patterns."
+      },
+      "highlights": {
+        "pt-BR": [
+          "Controle de swing",
+          "Pan por instrumento",
+          "Inserção de itens MIDI"
+        ],
+        "en": [
+          "Swing control",
+          "Per-instrument pan",
+          "MIDI item insertion"
+        ]
+      },
+      "screenshots": [
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212417.png",
+          "width": 880,
+          "height": 601,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Grade de oito instrumentos",
+            "en": "Ritmo 8 — Eight-instrument step grid"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212417.webp"
+        },
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212434.png",
+          "width": 1393,
+          "height": 565,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Grade expandida com o padrão rítmico",
+            "en": "Ritmo 8 — Expanded grid with a drum pattern"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212434.webp"
+        },
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212452.png",
+          "width": 1389,
+          "height": 561,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Notas no piano roll",
+            "en": "Ritmo 8 — Notes in the piano roll"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212452.webp"
+        },
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212505.png",
+          "width": 1389,
+          "height": 564,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Padrão curto no sequenciador",
+            "en": "Ritmo 8 — Short pattern in the sequencer"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212505.webp"
+        },
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212519.png",
+          "width": 1389,
+          "height": 565,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Passos de bateria e percussão",
+            "en": "Ritmo 8 — Drum and percussion steps"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212519.webp"
+        },
+        {
+          "src": "assets/ritmo-8/Captura de tela 2026-12-07 212533.png",
+          "width": 1385,
+          "height": 779,
+          "alt": {
+            "pt-BR": "Ritmo 8 — Sequenciador aberto na DAW",
+            "en": "Ritmo 8 — Sequencer open in the DAW"
+          },
+          "preview": "assets/ritmo-8/Captura de tela 2026-12-07 212533.webp"
+        }
+      ],
+      "releaseRepository": "LucasBGonzaga/bg-lab-ritmo-8",
+      "features": {
+        "pt-BR": [
+          "Oito instrumentos",
+          "Sequenciador por passos",
+          "Quatro padrões",
+          "Controle de swing",
+          "Quantidade ajustável de passos",
+          "Volume e panorama por instrumento",
+          "Configuração de notas MIDI",
+          "Inserção de itens MIDI",
+          "Comece com os oito sons sintetizados do kit ou importe suas próprias amostras. No REAPER, você pode inserir o padrão como item MIDI."
+        ],
+        "en": [
+          "Eight instruments",
+          "Step sequencing",
+          "Four patterns",
+          "Swing control",
+          "Adjustable step count",
+          "Per-instrument volume and pan",
+          "MIDI note configuration",
+          "MIDI item insertion",
+          "Start with eight synthesized kit sounds or import your own samples. In REAPER you can insert the pattern as a MIDI item."
+        ]
+      },
+      "technical": {
+        "pt-BR": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extraia o ZIP, copie a pasta .vst3 inteira para C:\\Program Files\\Common Files\\VST3 e atualize a lista de plugins da DAW.",
+          "version": "1.2.0"
+        },
+        "en": {
+          "systems": "Windows x64",
+          "formats": "VST3",
+          "install": "Extract the ZIP, copy the entire .vst3 folder to C:\\Program Files\\Common Files\\VST3 and rescan plugins in your DAW.",
+          "version": "1.2.0"
+        }
+      },
+      "categoryLabels": {
+        "pt-BR": "Sequenciador de bateria por passos"
+      },
+      "issueUrl": "https://github.com/LucasBGonzaga/bg-lab-ritmo-8/issues/new"
+    }
+  ],
+  "featuredPlugin": "teclasampler"
+}

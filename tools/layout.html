@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$intro">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$intro">
+  <meta property="og:locale" content="$locale">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/favicon.svg">
+  <link rel="alternate" hreflang="pt-BR" href="$pt_page">
+  <link rel="alternate" hreflang="en" href="$en_page">
+  <link rel="stylesheet" href="./assets/brand.css">
+  <link rel="stylesheet" href="./assets/home.css">
+  <script defer src="./assets/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">$skip</a>
+<header><div class="wrap bar">
+  <a href="$home"><img src="./assets/logo.svg" width="138" height="36" alt="BG Lab"></a>
+  <nav aria-label="$nav">$navigation</nav>
+  <div class="langs" aria-label="$language" role="group">$languages</div>
+</div></header>
+<main id="main" tabindex="-1">
+$content
+</main>
+<footer><div class="wrap bar"><img src="./assets/logo.svg" alt="BG Lab" width="108" height="28"><span>Lucas Braz Gonzaga · $country</span><a href="#main">$top</a></div></footer>
+<dialog id="viewer" aria-label="$screenshot"><form method="dialog"><button autofocus>$close</button></form><img alt=""></dialog>
+</body></html>
