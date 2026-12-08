@@ -1,6 +1,10 @@
 {
   "support": {
-    "pix": null,
+    "pix": {
+      "payload": "00020126580014BR.GOV.BCB.PIX013665739445-441b-404a-96b8-3f5db1fca0845204000053039865802BR5918Lucas Braz Gonzaga6009SAO PAULO62140510eyFS6EAfjY630404AA",
+      "recipient": "Lucas Braz Gonzaga",
+      "image": "assets/pix-04aa.png"
+    },
     "koFi": null,
     "buyMeACoffee": null,
     "githubSponsors": null,

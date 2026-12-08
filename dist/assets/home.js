@@ -31,6 +31,20 @@ languages.addEventListener("click", event => {
 });
 
 const viewer = document.querySelector("#viewer");
+const pixButton = document.querySelector("[data-pix-copy]");
+if (pixButton && navigator.clipboard) {
+  pixButton.hidden = false;
+  pixButton.addEventListener("click", async () => {
+    const panel = pixButton.closest("details");
+    const status = panel.querySelector('[role="status"]');
+    try {
+      await navigator.clipboard.writeText(panel.querySelector("code").textContent);
+      status.textContent = pixButton.dataset.done;
+    } catch {
+      status.textContent = pixButton.dataset.manual;
+    }
+  });
+}
 document.addEventListener("click", event => {
   const link = event.target.closest("a.shot");
   if (!link || !viewer.showModal) return;

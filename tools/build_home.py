@@ -153,8 +153,22 @@ def support_options(settings, lang):
     choices = []
     names = {"koFi": "Ko-fi", "buyMeACoffee": "Buy Me a Coffee", "githubSponsors": "GitHub Sponsors",
              "campaign": "Campanha especial" if lang == "pt-BR" else "Special campaign"}
-    if settings.get("pix"):
-        key = escape(settings["pix"])
+    pix = settings.get("pix")
+    if isinstance(pix, dict):
+        pt = lang == "pt-BR"
+        title = "Apoiar via Pix" if pt else "Support via Pix"
+        guide = "Escaneie pelo app do banco e escolha o valor." if pt else "Scan with your banking app and choose an amount."
+        recipient = "Recebedor" if pt else "Recipient"
+        copy = "Copiar código Pix" if pt else "Copy Pix code"
+        done = "Código copiado." if pt else "Code copied."
+        manual = "Selecione e copie o código abaixo." if pt else "Select and copy the code below."
+        choices.append(f'<details class="pix-panel"><summary>{title}</summary><p>{guide}</p>'
+                       f'<img src="./{escape(pix["image"])}" width="220" height="220" loading="lazy" alt="QR Code Pix">'
+                       f'<p>{recipient}: {escape(pix["recipient"])}</p>'
+                       f'<button type="button" hidden data-pix-copy data-done="{done}" data-manual="{manual}">{copy}</button>'
+                       f'<span role="status"></span><code>{escape(pix["payload"])}</code></details>')
+    elif pix:
+        key = escape(pix)
         label = "Chave Pix" if lang == "pt-BR" else "Pix key"
         choices.append(f'<details><summary>Pix</summary><p>{label} · <code>{key}</code></p></details>')
     for method, name in names.items():
