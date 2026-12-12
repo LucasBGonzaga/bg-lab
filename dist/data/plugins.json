@@ -3,6 +3,11 @@
     {
       "id": "teclasampler",
       "name": "TeclaSampler",
+      "demo": {
+        "src": "assets/teclasampler/demo.mp4",
+        "poster": "assets/teclasampler/demo.webp",
+        "youtubeId": "T1vxXDE3jMM"
+      },
       "category": "Multi-Instrument Sampler",
       "accent": "dourado",
       "distribution": "freeware",

@@ -140,9 +140,21 @@ def product_content(product, lang):
     related = " ".join(f'<a href="./{detail_page(p, lang)}">{escape(p["name"])}</a>'
                        for p in PRODUCTS if p != product)
     items = "".join(f"<li>{escape(s)}</li>" for s in product.get("features", product["highlights"])[lang])
+    art = gallery(product, lang, cover=True) or wave(product)
+    if demo := product.get("demo"):
+        if not re.fullmatch(r"[\w-]{11}", demo["youtubeId"], re.ASCII):
+            raise ValueError(f"Invalid YouTube ID for {product['id']}")
+        art = (
+            '<div class="plugin-demo">'
+            f'<video controls playsinline preload="none" width="1920" height="1080" '
+            f'aria-label="{labels["demo"]}" poster="./{escape(demo["poster"])}" src="./{escape(demo["src"])}"></video>'
+            f'<a class="demo-link" href="https://www.youtube.com/watch?v={demo["youtubeId"]}" '
+            f'target="_blank" rel="noopener noreferrer">{labels["youtube"]}</a>'
+            f'<small>{labels["download"]} · {escape(technical["formats"])} · {escape(technical["systems"])}</small></div>'
+        )
     return DETAIL.substitute(labels, home=pages[lang], support=COPY[lang]["support_title"],
         name=escape(product["name"]), desc=escape(product["description"][lang]), category=escape(category(product, lang)),
-        tone=TONES.get(product["accent"], "mint"), free=COPY[lang]["free"], art=gallery(product, lang, cover=True) or wave(product), items=items,
+        tone=TONES.get(product["accent"], "mint"), free=COPY[lang]["free"], art=art, items=items,
         screenshots=gallery(product, lang) or f'<p>{labels["later"]}</p>', specs=specs,
         installation=escape(technical.get("install") or labels["later"]), history=escape(technical.get("changes") or labels["later"]),
         issue_link=report, feedback_link=feedback_link, close_dialog=COPY[lang]["close"],

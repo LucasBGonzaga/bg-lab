@@ -33,7 +33,7 @@ class Page(HTMLParser):
             self.ids.add(fields["id"])
         if tag == "link" and fields.get("rel") == "alternate":
             self.languages[fields["hreflang"]] = fields["href"]
-        self.targets.extend(fields[key] for key in ("href", "src") if key in fields)
+        self.targets.extend(fields[key] for key in ("href", "src", "poster") if key in fields)
 
 
 def audit_pages():
