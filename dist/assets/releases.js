@@ -3,6 +3,12 @@ async function showLatestRelease(panel) {
   const { repository, later, loading, error } = panel.dataset;
   const status = panel.querySelector('[role="status"]');
   const list = panel.querySelector("ul");
+  const primary = panel.querySelector("[data-primary-download]");
+  panel.addEventListener("click", event => {
+    if (event.target.closest("[data-primary-download], .release-assets a")) {
+      document.querySelector("#download-thanks").showModal();
+    }
+  });
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 10000);
   status.textContent = loading;
@@ -14,7 +20,7 @@ async function showLatestRelease(panel) {
       signal: controller.signal
     });
     if (response.status === 404) {
-      status.textContent = later;
+      status.textContent = primary ? "" : later;
       return;
     }
     if (!response.ok) throw new Error("Release lookup failed");
@@ -37,12 +43,10 @@ async function showLatestRelease(panel) {
       const url = new URL(asset.browser_download_url);
       if (url.origin !== "https://github.com" || url.username || url.password ||
           !url.pathname.toLowerCase().startsWith(prefix)) continue;
+      if (primary && url.href === primary.href) continue;
       const link = document.createElement("a");
       link.href = url.href;
       link.textContent = asset.name;
-      link.addEventListener("click", () => {
-        document.querySelector("#download-thanks").showModal();
-      });
       const item = document.createElement("li");
       item.append(link);
       links.push(item);
@@ -51,11 +55,13 @@ async function showLatestRelease(panel) {
       dateStyle: "long", timeZone: "UTC"
     }).format(published);
     document.querySelector("#release-version").textContent = release.tag_name;
-    status.textContent = [release.tag_name, date, ...(links.length ? [] : [later])].join(" · ");
+    const hasPrimary = primary && release.assets.some(asset => asset?.browser_download_url === primary.href);
+    if (primary && !hasPrimary && links.length) primary.remove();
+    status.textContent = [release.tag_name, date, ...(links.length || primary ? [] : [later])].join(" · ");
     list.replaceChildren(...links);
     list.hidden = !links.length;
   } catch {
-    status.textContent = error;
+    status.textContent = primary ? "" : error;
   } finally {
     clearTimeout(timeout);
   }

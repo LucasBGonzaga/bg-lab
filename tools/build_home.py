@@ -121,10 +121,19 @@ def product_content(product, lang):
         if not re.fullmatch(r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+", repository) or repository.split("/")[1] in {".", ".."}:
             raise ValueError(f"Invalid releaseRepository for {product['id']}")
         messages = LOCALES[lang]["release"]
+        direct = ""
+        if asset := product.get("primaryAsset"):
+            if not re.fullmatch(r"[A-Za-z0-9_.-]+\.zip", asset):
+                raise ValueError("Invalid release filename")
+            url = f"https://github.com/{repository}/releases/download/v{version}/{asset}"
+            action = "Baixar" if lang == "pt-BR" else "Download"
+            direct = (f'<a class="cta" data-primary-download href="{url}">'
+                      f'{action} {escape(technical["formats"])} · {escape(technical["systems"])}</a>'
+                      f'<p><strong>{escape(product["downloadNotice"][lang])}</strong></p>')
         release_panel = (
             f'<div id="release" data-repository="{repository}" data-later="{labels["later"]}" '
             f'data-error="{messages["error"]}" data-loading="{messages["loading"]}">'
-            f'<p role="status"></p><ul class="release-assets" hidden></ul>'
+            f'{direct}<p role="status"></p><ul class="release-assets" hidden></ul>'
             f'<p><a class="product-link" href="https://github.com/{repository}/releases">{messages["github"]}</a></p>'
             '</div><script defer src="./assets/releases.js"></script>'
         )
